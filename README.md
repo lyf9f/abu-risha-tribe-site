@@ -1,16 +1,98 @@
-# React + Vite
+# موقع عشيرة أبو ريشة التميمي
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+موقع إلكتروني احترافي لعشيرة أبو ريشة التميمي - إحدى فروع عشيرة بني تميم العريقة في بغداد.
 
-Currently, two official plugins are available:
+## 🌐 الموقع المباشر
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+**https://aburishha-tribe.vercel.app**
 
-## React Compiler
+## 📋 المحتويات
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+الموقع يتضمن الأقسام التالية:
 
-## Expanding the ESLint configuration
+### 1. **الصفحة الرئيسية** (Home)
+- شريط ترحيب جذاب
+- نبذة تعريفية عن العشيرة
+- روابط سريعة للأقسام الأخرى
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### 2. **عن العشيرة** (About)
+- معلومات النسب والانتماء
+- الانتشار الجغرافي
+- السمعة العشائرية
+
+### 3. **القيم والمبادئ** (Values)
+- التمسك بالأرض والهوية
+- احترام العُرف العشائري
+- التكاتف الاجتماعي
+- نصرة الحق
+- السلم المجتمعي
+
+### 4. **الدور الاجتماعي** (Social Role)
+- حل النزاعات العشائرية
+- تعزيز السلم الأهلي
+- دعم التعايش الاجتماعي
+- الوقوف مع القضايا العادلة
+
+### 5. **القيادة** (Leadership)
+- معلومات عن الحاج علاء حسين أبوريشة التميمي - رئيس العشيرة
+- المبادئ والقيم
+- الإنجازات والمساهمات
+- كلمة الرئيس
+
+### 6. **معرض الصور** (Gallery)
+- التجمعات العشائرية
+- الفعاليات والمناسبات
+- الأنشطة الاجتماعية
+- التراث والتقاليد
+
+### 7. **التواصل معنا** (Contact)
+- نموذج تواصل فعال
+- معلومات التواصل المباشرة
+- ساعات العمل
+
+## 🎨 التصميم والتقنيات
+
+- **Frontend Framework:** React 19
+- **Build Tool:** Vite
+- **Styling:** Tailwind CSS
+- **Language:** Arabic (RTL)
+- **Responsive Design:** يعمل على جميع الأجهزة
+
+## 🔍 تحسين محرك البحث (SEO)
+
+الموقع محسّن بالكامل للبحث عن "قرية أبو ريشة بني تميم في بغداد":
+
+- ✅ Meta Tags محسّنة
+- ✅ Open Graph Tags
+- ✅ Structured Data (Schema.org)
+- ✅ robots.txt
+- ✅ sitemap.xml
+- ✅ Canonical Tags
+- ✅ كلمات مفتاحية محسّنة
+
+## 📦 التثبيت والتطوير المحلي
+
+### المتطلبات
+- Node.js 16+
+- npm أو pnpm
+
+### خطوات التثبيت
+
+```bash
+git clone <repository-url>
+cd abu-risha-tribe-site
+npm install
+npm run dev
+```
+
+## 🚀 النشر على Vercel
+
+الموقع مُعد للنشر المباشر على Vercel.
+
+## 👨‍💼 القيادة
+
+**الحاج علاء حسين أبوريشة التميمي** - رئيس العشيرة
+
+---
+
+تم تطوير الموقع بعناية لتعكس هوية وقيم عشيرة أبو ريشة التميمي الأصيلة.
