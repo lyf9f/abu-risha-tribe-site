@@ -15,10 +15,12 @@ export default function Leadership() {
               {/* صورة الرئيس */}
               <div className="md:col-span-1 bg-gradient-to-br from-green-700 to-green-900 p-8 flex items-center justify-center min-h-96">
                 <div className="text-center">
-                  <div className="w-32 h-32 bg-yellow-400 rounded-full mx-auto mb-4 flex items-center justify-center">
-                    <span className="text-6xl">👨‍💼</span>
-                  </div>
-                  <p className="text-white font-semibold">الحاج علاء حسين</p>
+                  <img 
+                    src="/alaa-abu-risha.jpg" 
+                    alt="الحاج علاء حسين أبوريشة التميمي" 
+                    className="w-48 h-64 object-cover rounded-lg shadow-2xl mb-4 border-4 border-yellow-400"
+                  />
+                  <p className="text-white font-semibold mt-4">الحاج علاء حسين</p>
                   <p className="text-yellow-300 text-sm">رئيس العشيرة</p>
                 </div>
               </div>
